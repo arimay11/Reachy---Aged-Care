@@ -1,0 +1,11 @@
+# Install according to local ROCm/CUDA/CPU compatibility.
+# Tested package versions were not captured in the archived project.
+openai
+gradio
+fasttext-wheel
+transformers
+torch
+librosa
+soundfile
+huggingface-hub
+ollama

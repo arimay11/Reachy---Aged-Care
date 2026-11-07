@@ -1,0 +1,6 @@
+case_id,turn_number,meaning_1to5,fluency_1to5,naturalness_1to5,emotional_appropriateness_1to5,audio_pronunciation_1to5,audio_pacing_1to5,audio_file
+P08-A,1,5,5,4,5,5,4,P08-A_turn_01.wav
+P08-A,2,5,5,2,5,3,3,P08-A_turn_02.wav
+P08-A,3,5,5,4,5,4,5,P08-A_turn_03.wav
+P08-A,4,5,5,4,5,5,5,P08-A_turn_04.wav
+P08-A,5,4,4,4,4,5,4,P08-A_turn_05.wav

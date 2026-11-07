@@ -1,0 +1,29 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.pytest_cache/
+
+# Downloaded models and caches
+.cache/
+models/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Generated recordings and transient logs
+Audio_outputs/
+STT_results/audio/
+Test_logs/
+Transcripts/
+*.tmp
+.DS_Store

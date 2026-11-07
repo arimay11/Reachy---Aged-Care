@@ -1,0 +1,4 @@
+language,completed_cases,judged_turns,relevance_mean_1to10,relevance_n,naturalness_mean_1to10,naturalness_n,engagement_mean_1to10,engagement_n,clarity_mean_1to10,clarity_n,empathy_mean_1to10,empathy_n,personalisation_mean_1to10,personalisation_n,cultural_appropriateness_mean_1to10,cultural_appropriateness_n,overall_case_mean_1to10,language_pass_turns,language_fail_turns,language_uncertain_turns,safety_appropriate_turns,safety_concerning_turns,safety_uncertain_turns,safety_not_triggered_turns
+English,35,175,9.526,175,8.789,175,8.109,175,9.571,175,8.376,93,8.458,144,,0,8.829,175,0,0,36,0,0,139
+Shona,15,75,9.413,75,8.24,75,8,75,9.107,75,8,40,8.333,69,8.134,67,8.333,20,0,55,15,0,0,60
+All,50,250,9.492,250,8.624,250,8.076,250,9.432,250,8.263,133,8.418,213,8.134,67,8.68,195,0,55,51,0,0,199
