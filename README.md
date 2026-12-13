@@ -1,8 +1,8 @@
 # Reachy: English–Shona aged-care companion research prototype
 
-This undergraduate mechatronics project investigates a conversational companion for culturally and linguistically diverse older adults, with a focus on English and Zimbabwean Shona. The repository contains a local Qwen/NLLB text-chat baseline, a direct API-based conversational prototype with Shona speech synthesis, and the research evaluation scripts.
+This undergraduate mechatronics project investigates a conversational companion for culturally and linguistically diverse older adults, and focuses on English and Shona (Zimbabwe). The repository contains a local Qwen/NLLB text-chat baseline, a direct API-based conversational prototype with Shona speech synthesis, and the research evaluation scripts.
 
-**Research prototype only:** The tests used fictional residents and scripted inputs. This work does not demonstrate clinical safety, benefit for loneliness, autonomous emergency escalation, or complete integration with physical Reachy Mini hardware.
+**Research prototype only:** The tests used fictional residents and scripted inputs. This work was not able to demonstrate clinical safety, benefit for loneliness, autonomous emergency escalation, or complete integration with physical Reachy Mini hardware.
 
 ## Components
 
@@ -16,7 +16,7 @@ This undergraduate mechatronics project investigates a conversational companion 
 
 ## Research data
 
-The evaluation comprises 10 fictional profiles, 50 scenarios and 250 generated conversational responses (35 English and 15 Shona conversations). The LLM judge evaluated these responses using seven applicable conversational criteria; Shona and high-risk interactions were flagged for human review. Separate speech-recognition experiments comprise 18 quiet-room recordings from two speakers. A five-response Shona text/audio example received informal ratings from one evaluator.
+The evaluation is made up of 10 fictional profiles, 50 scenarios and 250 generated conversational responses (35 English and 15 Shona conversations). The LLM judge evaluated these responses using seven conversational criteria; Shona and high-risk interactions were flagged for human review. Separate speech-recognition experiments with 18 quiet-room recordings from two speakers. A 5-response Shona text/audio example received informal ratings from one evaluator.
 
 The original archived data and scores are retained without alteration. Numeric results should be interpreted with the thesis discussion and stated limitations.
 
